@@ -11,7 +11,7 @@
     <meta name="description"
           content="Промышленный альпинизм. Фасадные, ремонтные, монтажные и покрасочные работы на высоте.">
 
-    <meta name="theme-color" content="#101419">
+    <meta name="theme-color" content="#f3f3f0">
 
     <link rel="stylesheet" href="static/css/style.css">
 </head>
@@ -19,23 +19,20 @@
 <body>
 
 <header class="header">
-
     <div class="container header-content">
 
         <a href="#" class="logo">
             <span class="logo-icon">П</span>
-            <span style="font-size: 13px; letter-spacing: 1px; line-height: 1.3;">
+            <span class="logo-text">
                 ПРОМЫШЛЕННЫЙ<br>АЛЬПИНИЗМ
             </span>
         </a>
 
         <nav class="navigation" id="navigation">
-
             <a href="#services">Услуги</a>
             <a href="#about">О компании</a>
             <a href="#works">Наши работы</a>
             <a href="#contacts">Контакты</a>
-
         </nav>
 
         <a href="tel:+79610793712" class="header-phone">
@@ -51,15 +48,18 @@
         </button>
 
     </div>
-
 </header>
-
 
 <main>
 
     <!-- ГЛАВНЫЙ ЭКРАН -->
 
     <section class="hero">
+
+        <div class="hero-image">
+            <img src="static/images/01-rope-access-facade.webp"
+                 alt="Промышленный альпинист выполняет высотные работы">
+        </div>
 
         <div class="hero-overlay"></div>
 
@@ -81,15 +81,13 @@
             </p>
 
             <div class="hero-buttons">
-
                 <a href="#contacts" class="button button-primary">
-                    Заказать работы
+                    Обсудить задачу
                 </a>
 
                 <a href="#services" class="button button-outline">
-                    Наши услуги
+                    Все услуги
                 </a>
-
             </div>
 
             <div class="hero-note">
@@ -98,6 +96,8 @@
             </div>
 
         </div>
+
+        <div class="hero-index">01 / ВЫСОТНЫЕ РАБОТЫ</div>
 
     </section>
 
@@ -108,21 +108,25 @@
 
         <div class="container">
 
-            <div class="section-label">
-                ЧТО МЫ ДЕЛАЕМ
+            <div class="section-heading">
+                <div>
+                    <div class="section-label">НАПРАВЛЕНИЯ РАБОТ</div>
+                    <h2>Наши услуги</h2>
+                </div>
+
+                <p class="section-description">
+                    Выполняем высотные работы различной сложности
+                    с применением технологий промышленного альпинизма.
+                </p>
             </div>
-
-            <h2>Наши услуги</h2>
-
-            <p class="section-description">
-                Выполняем высотные работы различной сложности
-                с применением технологий промышленного альпинизма.
-            </p>
 
             <div class="services-grid">
 
                 <article class="service-card">
-                    <div class="service-number">01</div>
+                    <div class="service-top">
+                        <span class="service-number">01</span>
+                        <span class="service-arrow">↗</span>
+                    </div>
                     <h3>Фасадные работы</h3>
                     <p>
                         Ремонт, восстановление и обслуживание
@@ -131,7 +135,10 @@
                 </article>
 
                 <article class="service-card">
-                    <div class="service-number">02</div>
+                    <div class="service-top">
+                        <span class="service-number">02</span>
+                        <span class="service-arrow">↗</span>
+                    </div>
                     <h3>Герметизация швов</h3>
                     <p>
                         Удаление старого герметика,
@@ -140,7 +147,10 @@
                 </article>
 
                 <article class="service-card">
-                    <div class="service-number">03</div>
+                    <div class="service-top">
+                        <span class="service-number">03</span>
+                        <span class="service-arrow">↗</span>
+                    </div>
                     <h3>Покрасочные работы</h3>
                     <p>
                         Окраска металлических конструкций,
@@ -149,7 +159,10 @@
                 </article>
 
                 <article class="service-card">
-                    <div class="service-number">04</div>
+                    <div class="service-top">
+                        <span class="service-number">04</span>
+                        <span class="service-arrow">↗</span>
+                    </div>
                     <h3>Монтажные работы</h3>
                     <p>
                         Монтаж и демонтаж различных конструкций
@@ -158,7 +171,10 @@
                 </article>
 
                 <article class="service-card">
-                    <div class="service-number">05</div>
+                    <div class="service-top">
+                        <span class="service-number">05</span>
+                        <span class="service-arrow">↗</span>
+                    </div>
                     <h3>Мойка фасадов</h3>
                     <p>
                         Очистка окон, фасадов и наружных
@@ -167,7 +183,10 @@
                 </article>
 
                 <article class="service-card">
-                    <div class="service-number">06</div>
+                    <div class="service-top">
+                        <span class="service-number">06</span>
+                        <span class="service-arrow">↗</span>
+                    </div>
                     <h3>Промышленные объекты</h3>
                     <p>
                         Обслуживание и ремонт конструкций
@@ -189,19 +208,19 @@
         <div class="container about-grid">
 
             <div class="about-image">
+                <img src="static/images/02-brick-facade-work.webp"
+                     alt="Высотные фасадные работы"
+                     loading="lazy">
 
-                <img
-                        src="static/images/02-brick-facade-work.webp"
-                        alt="Специалист выполняет высотные фасадные работы"
-                        loading="lazy">
-
+                <div class="about-image-caption">
+                    <span>ПРОМЫШЛЕННЫЙ</span>
+                    <strong>АЛЬПИНИЗМ</strong>
+                </div>
             </div>
 
             <div class="about-content">
 
-                <div class="section-label">
-                    О НАС
-                </div>
+                <div class="section-label">О НАС</div>
 
                 <h2>
                     Высота — наша<br>
@@ -220,8 +239,9 @@
                     и безопасности.
                 </p>
 
-                <a href="#contacts" class="button button-primary">
+                <a href="#contacts" class="button button-dark">
                     Связаться с нами
+                    <span>↗</span>
                 </a>
 
             </div>
@@ -237,37 +257,38 @@
 
         <div class="container">
 
-            <div class="section-label">
-                ПРАКТИЧЕСКИЙ ОПЫТ
+            <div class="section-heading">
+                <div>
+                    <div class="section-label">ПРАКТИЧЕСКИЙ ОПЫТ</div>
+                    <h2>Наши работы</h2>
+                </div>
+
+                <p class="section-description">
+                    Фотографии реальных высотных работ.
+                </p>
             </div>
-
-            <h2>Наши работы</h2>
-
-            <p class="section-description">
-                Фотографии реальных высотных работ.
-            </p>
 
             <div class="works-grid">
 
                 <div class="work-item work-large">
-                    <img
-                            src="static/images/01-rope-access-facade.webp"
-                            alt="Промышленный альпинист на высоте"
-                            loading="lazy">
+                    <img src="static/images/01-rope-access-facade.webp"
+                         alt="Промышленный альпинист на высоте"
+                         loading="lazy">
+                    <span class="work-caption">01 / ВЫСОТНЫЕ РАБОТЫ</span>
                 </div>
 
                 <div class="work-item">
-                    <img
-                            src="static/images/03-industrial-worker-selfie.webp"
-                            alt="Промышленный альпинист на промышленном объекте"
-                            loading="lazy">
+                    <img src="static/images/03-industrial-worker-selfie.webp"
+                         alt="Промышленный альпинист на объекте"
+                         loading="lazy">
+                    <span class="work-caption">02 / РАБОТА НА ОБЪЕКТЕ</span>
                 </div>
 
                 <div class="work-item">
-                    <img
-                            src="static/images/04-facade-repair.webp"
-                            alt="Ремонт фасада здания"
-                            loading="lazy">
+                    <img src="static/images/04-facade-repair.webp"
+                         alt="Ремонт фасада здания"
+                         loading="lazy">
+                    <span class="work-caption">03 / ФАСАДНЫЕ РАБОТЫ</span>
                 </div>
 
             </div>
@@ -283,9 +304,7 @@
 
         <div class="container contact-content">
 
-            <div class="section-label">
-                СВЯЖИТЕСЬ С НАМИ
-            </div>
+            <div class="section-label">КОНТАКТЫ</div>
 
             <h2>
                 Есть задача<br>
@@ -299,24 +318,18 @@
 
             <div class="contact-details">
 
-                <a href="tel:+79610793712"
-                   class="button button-primary">
-
+                <a href="tel:+79610793712" class="button button-primary">
                     Позвонить
-
+                    <span>↗</span>
                 </a>
 
-                <div class="contact-phone">
-                    <a href="tel:+79610793712">
-                        +7 (961) 079-37-12
-                    </a>
-                </div>
+                <a href="tel:+79610793712" class="contact-phone">
+                    +7 (961) 079-37-12
+                </a>
 
-                <div class="contact-email">
-                    <a href="mailto:promalpvlg@mail.ru">
-                        promalpvlg@mail.ru
-                    </a>
-                </div>
+                <a href="mailto:promalpvlg@mail.ru" class="contact-email">
+                    promalpvlg@mail.ru
+                </a>
 
             </div>
 
@@ -327,34 +340,24 @@
 </main>
 
 
-<!-- ПОДВАЛ -->
-
 <footer class="footer">
 
     <div class="container footer-content">
 
-        <div class="logo">
-
+        <a href="#" class="logo">
             <span class="logo-icon">П</span>
-
-            <span style="font-size: 13px; letter-spacing: 1px; line-height: 1.3;">
+            <span class="logo-text">
                 ПРОМЫШЛЕННЫЙ<br>АЛЬПИНИЗМ
             </span>
+        </a>
 
-        </div>
+        <p>Промышленный альпинизм и высотные работы</p>
 
-        <p>
-            Промышленный альпинизм и высотные работы
-        </p>
-
-        <p>
-            © 2026 Все права защищены
-        </p>
+        <p>© 2026 Все права защищены</p>
 
     </div>
 
 </footer>
-
 
 <script src="static/js/main.js"></script>
 
