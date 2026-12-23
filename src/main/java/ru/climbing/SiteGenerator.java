@@ -1,9 +1,9 @@
+
 package ru.climbing;
 
 import java.io.IOException;
 import java.nio.file.Files;
 import java.nio.file.Path;
-import java.nio.file.Paths;
 import java.nio.file.StandardCopyOption;
 import java.util.stream.Stream;
 
@@ -15,32 +15,31 @@ public class SiteGenerator {
                 "src/main/resources"
         );
 
-        Path output = projectRoot.resolve(
-                "target/site"
-        );
+        // Готовый сайт для публикации
+        Path output = projectRoot.resolve("public");
 
         Path templates = resources.resolve("templates");
         Path staticFiles = resources.resolve("static");
 
         // Проверяем исходные папки
-        if (!Files.exists(templates)) {
+        if (!Files.isDirectory(templates)) {
             throw new IOException("Не найдена папка templates");
         }
 
-        if (!Files.exists(staticFiles)) {
+        if (!Files.isDirectory(staticFiles)) {
             throw new IOException("Не найдена папка static");
+        }
+
+        Path index = templates.resolve("index.html");
+
+        if (!Files.isRegularFile(index)) {
+            throw new IOException("Не найден index.html");
         }
 
         // Создаём папку готового сайта
         Files.createDirectories(output);
 
-        // Копируем главную HTML-страницу
-        Path index = templates.resolve("index.html");
-
-        if (!Files.exists(index)) {
-            throw new IOException("Не найден index.html");
-        }
-
+        // Копируем главную страницу
         Files.copy(
                 index,
                 output.resolve("index.html"),
@@ -55,6 +54,10 @@ public class SiteGenerator {
 
         System.out.println("HTML скопирован");
         System.out.println("CSS, JS и изображения скопированы");
+
+        System.out.println();
+        System.out.println("Сайт успешно создан!");
+        System.out.println("Папка публикации: public");
     }
 
     private void copyDirectory(
@@ -66,32 +69,24 @@ public class SiteGenerator {
 
         try (Stream<Path> paths = Files.walk(source)) {
 
-            paths.forEach(file -> {
+            for (Path file : (Iterable<Path>) paths::iterator) {
 
-                try {
+                Path relative = source.relativize(file);
+                Path target = destination.resolve(relative);
 
-                    Path relative = source.relativize(file);
+                if (Files.isDirectory(file)) {
 
-                    Path target = destination.resolve(relative);
+                    Files.createDirectories(target);
 
-                    if (Files.isDirectory(file)) {
+                } else {
 
-                        Files.createDirectories(target);
-
-                    } else {
-
-                        Files.copy(
-                                file,
-                                target,
-                                StandardCopyOption.REPLACE_EXISTING
-                        );
-                    }
-
-                } catch (IOException e) {
-
-                    throw new RuntimeException(e);
+                    Files.copy(
+                            file,
+                            target,
+                            StandardCopyOption.REPLACE_EXISTING
+                    );
                 }
-            });
+            }
         }
     }
 }
